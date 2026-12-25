@@ -29,6 +29,7 @@ Consistent LeetCode practice repository containing well-structured C++ solutions
 | [0238-product-of-array-except-self](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0322-coin-change](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0496-next-greater-element-i](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0496-next-greater-element-i) |
@@ -331,6 +332,7 @@ Consistent LeetCode practice repository containing well-structured C++ solutions
 | [0200-number-of-islands](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0210-course-schedule-ii) |
+| [0322-coin-change](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0547-number-of-provinces) |
 | [0662-maximum-width-of-binary-tree](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0662-maximum-width-of-binary-tree) |
@@ -427,6 +429,7 @@ Consistent LeetCode practice repository containing well-structured C++ solutions
 | [0070-climbing-stairs](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0139-word-break) |
+| [0322-coin-change](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0542-01-matrix) |
@@ -529,9 +532,11 @@ Consistent LeetCode practice repository containing well-structured C++ solutions
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0518-coin-change-ii) |
 ## Complete Knapsack
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0322-coin-change) |
 | [0518-coin-change-ii](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
