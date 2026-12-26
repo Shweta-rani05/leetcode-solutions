@@ -39,6 +39,7 @@ Consistent LeetCode practice repository containing well-structured C++ solutions
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0912-sort-an-array](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0912-sort-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [0994-rotting-oranges](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1932-merge-bsts-to-create-single-bst](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/1932-merge-bsts-to-create-single-bst) |
@@ -128,6 +129,7 @@ Consistent LeetCode practice repository containing well-structured C++ solutions
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0912-sort-an-array](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0912-sort-an-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Counting
 |  |
 | ------- |
@@ -156,6 +158,7 @@ Consistent LeetCode practice repository containing well-structured C++ solutions
 | [0151-reverse-words-in-a-string](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0234-palindrome-linked-list](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0234-palindrome-linked-list) |
 | [0295-find-median-from-data-stream](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0295-find-median-from-data-stream) |
+| [0977-squares-of-a-sorted-array](https://github.com/Shweta-rani05/leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Trie
 |  |
 | ------- |
